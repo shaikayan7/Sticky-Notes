@@ -1,0 +1,29 @@
+.note {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  background: #fffa65;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+  resize: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.deleteBtn {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+  font-size: 14px;
+}
+*{
+  background-image: url(https://www.google.com/imgres?q=sticky%20notes&imgurl=https%3A%2F%2Fimg.freepik.com%2Ffree-vector%2Fyellow-note-with-red-paperclip_1308-175864.jpg%3Fsemt%3Dais_hybrid%26w%3D740%26q%3D80&imgrefurl=https%3A%2F%2Fwww.freepik.com%2Ffree-photos-vectors%2Fsticky-note-transparent-background%2F2&docid=06AvPR7LfsOdlM&tbnid=MLLNRbQFEJ5YbM&vet=12ahUKEwjwsLuQ7fePAxUB1zgGHeslB1IQM3oECGwQAA..i&w=740&h=771&hcb=2&ved=2ahUKEwjwsLuQ7fePAxUB1zgGHeslB1IQM3oECGwQAA);
+}
